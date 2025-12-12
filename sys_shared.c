@@ -17,6 +17,7 @@
 #pragma comment(lib, "winmm.lib")
 #endif
 #else
+#define __USE_XOPEN_EXTENDED
 # include <unistd.h>
 # include <fcntl.h>
 # include <sys/time.h>
